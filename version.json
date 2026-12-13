@@ -1,0 +1,15 @@
+{
+  "Status": true,
+  "Message": "Update available",
+  "Result": {
+    "ReleaseId": 2,
+    "VersionName": "1.0.1",
+    "BuildNumber": 2,
+    "DownloadUrl": "https://github.com/ablets/SelfUpdatingApp-Releases/releases/download/v1.0.1/SELFUPDATE_LIVE_v1.0.1_2_202612132326.apk",
+    "ReleaseNotes": "Test update: v1.0.0 (build 1) to v1.0.1 (build 2).",
+    "IsMandatory": false,
+    "FileSize": 51396193,
+    "Sha256": "9070844e6c40cb84b0952e1d31d53c34b6a4dbbbb2b7dbc0576d00948b701830",
+    "IosUrl": ""
+  }
+}
