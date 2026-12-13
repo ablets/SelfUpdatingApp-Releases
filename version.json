@@ -2,14 +2,14 @@
   "Status": true,
   "Message": "Update available",
   "Result": {
-    "ReleaseId": 3,
-    "VersionName": "1.0.2",
-    "BuildNumber": 3,
-    "DownloadUrl": "https://github.com/ablets/SelfUpdatingApp-Releases/releases/download/v1.0.2/SELFUPDATE_LIVE_v1.0.2_3_202612132351.apk",
-    "ReleaseNotes": "First build signed with the release key.\n- Check for updates button on the login screen\n- Clearer message when the login server can't be reached\n\nPhones with v1.0.0 or v1.0.1 (debug key) must uninstall once and install this build manually.",
+    "ReleaseId": 4,
+    "VersionName": "1.0.3",
+    "BuildNumber": 4,
+    "DownloadUrl": "https://github.com/ablets/SelfUpdatingApp-Releases/releases/download/v1.0.3/SELFUPDATE_LIVE_v1.0.3_4_202612132358.apk",
+    "ReleaseNotes": "Update test on the release key: v1.0.2 should update to this build in-app or through Obtainium.",
     "IsMandatory": false,
     "FileSize": 51396193,
-    "Sha256": "852d04b0ca358fff6cc9553a7b111ae344f804cd09bdf9ac97a5174ec7cbcc90",
+    "Sha256": "8ee367da4fd0e5f8e8c1f147368dbacc04750e7572ae7ecb1070a22a1f3742c5",
     "IosUrl": ""
   }
 }
