@@ -2,14 +2,14 @@
   "Status": true,
   "Message": "Update available",
   "Result": {
-    "ReleaseId": 5,
-    "VersionName": "1.0.4",
-    "BuildNumber": 5,
-    "DownloadUrl": "https://github.com/ablets/SelfUpdatingApp-Releases/releases/download/v1.0.4/SELFUPDATE_LIVE_v1.0.4_5_202612140014.apk",
-    "ReleaseNotes": "New update bar: download without blocking the app, progress in MB, Install appears only when the download is complete.\nSees new releases immediately.",
+    "ReleaseId": 6,
+    "VersionName": "1.0.5",
+    "BuildNumber": 6,
+    "DownloadUrl": "https://github.com/ablets/SelfUpdatingApp-Releases/releases/download/v1.0.5/SELFUPDATE_LIVE_v1.0.5_6_202612140016.apk",
+    "ReleaseNotes": "Update test for the new update bar: v1.0.4 should download and install this build.",
     "IsMandatory": false,
     "FileSize": 51380397,
-    "Sha256": "bc14f70e754b0fd51afe7792e1f8087b79c5c9b0e55f119e492cf275922b6ad9",
+    "Sha256": "7581883c5cc38a28cba95a379d855542c0c49a78a77083df10dbc9bf41dea1ee",
     "IosUrl": ""
   }
 }
