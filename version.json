@@ -1,16 +1,15 @@
 {
-  "Status": true,
-  "Message": "Update available",
+  "Message": "New update available",
   "Result": {
-    "ReleaseId": 9,
-    "VersionName": "1.0.9",
-    "BuildNumber": 9,
-    "DownloadUrl": "https://github.com/ablets/SelfUpdatingApp-Releases/releases/download/v1.0.9/SELFUPDATE_LIVE_v1.0.9_9_202612140959.apk",
-    "ReleaseNotes": "Version 1.0.9 (build 9). Optional update.",
+    "BuildNumber": 16,
+    "DownloadUrl": "https://github.com/SelfUpdatingApp-Releases/releases/latest/download/SFT_v1.0.16_16_202612141706.apk",
     "IsMandatory": false,
-    "MinBuildNumber": 8,
-    "FileSize": 51429549,
-    "Sha256": "b40c42d3545968839c9f8df892df9b201981e935d1581dc179b1dd98fe50cebc",
-    "IosUrl": ""
-  }
+    "ReleaseId": 16,
+    "FileSize": 54344887,
+    "VersionName": "1.0.16",
+    "MinBuildNumber": 0,
+    "Sha256": "7d357d50076bd798b2806dad267924af849ba6d6472fc222deba164315f5e0d7",
+    "ReleaseNotes": "Test self-update from GitHub"
+  },
+  "Status": true
 }
