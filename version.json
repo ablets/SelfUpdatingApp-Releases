@@ -2,14 +2,15 @@
   "Status": true,
   "Message": "Update available",
   "Result": {
-    "ReleaseId": 7,
-    "VersionName": "1.0.7",
-    "BuildNumber": 7,
-    "DownloadUrl": "https://github.com/ablets/SelfUpdatingApp-Releases/releases/download/v1.0.7/SELFUPDATE_LIVE_v1.0.7_7_202612140701.apk",
-    "ReleaseNotes": "Version 1.0.7 (build 7). Same app as 1.0.5.",
-    "IsMandatory": false,
-    "FileSize": 51380397,
-    "Sha256": "e6b0538cffb7d4435362edd9d7b33d2073b0613dcf0bd40791048ac8c03b8f95",
+    "ReleaseId": 8,
+    "VersionName": "1.0.8",
+    "BuildNumber": 8,
+    "DownloadUrl": "https://github.com/ablets/SelfUpdatingApp-Releases/releases/download/v1.0.8/SELFUPDATE_LIVE_v1.0.8_8_202612140844.apk",
+    "ReleaseNotes": "Required update.\nImportant updates now show a full-screen Update required page.",
+    "IsMandatory": true,
+    "MinBuildNumber": 8,
+    "FileSize": 51429549,
+    "Sha256": "1ea52f84d303d7f910b07c2def5d3c75320dddd8071298d1dc386e7bcc083a15",
     "IosUrl": ""
   }
 }
