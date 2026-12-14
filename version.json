@@ -2,15 +2,15 @@
   "Status": true,
   "Message": "Update available",
   "Result": {
-    "ReleaseId": 8,
-    "VersionName": "1.0.8",
-    "BuildNumber": 8,
-    "DownloadUrl": "https://github.com/ablets/SelfUpdatingApp-Releases/releases/download/v1.0.8/SELFUPDATE_LIVE_v1.0.8_8_202612140844.apk",
-    "ReleaseNotes": "Required update.\nImportant updates now show a full-screen Update required page.",
-    "IsMandatory": true,
+    "ReleaseId": 9,
+    "VersionName": "1.0.9",
+    "BuildNumber": 9,
+    "DownloadUrl": "https://github.com/ablets/SelfUpdatingApp-Releases/releases/download/v1.0.9/SELFUPDATE_LIVE_v1.0.9_9_202612140959.apk",
+    "ReleaseNotes": "Version 1.0.9 (build 9). Optional update.",
+    "IsMandatory": false,
     "MinBuildNumber": 8,
     "FileSize": 51429549,
-    "Sha256": "1ea52f84d303d7f910b07c2def5d3c75320dddd8071298d1dc386e7bcc083a15",
+    "Sha256": "b40c42d3545968839c9f8df892df9b201981e935d1581dc179b1dd98fe50cebc",
     "IosUrl": ""
   }
 }
